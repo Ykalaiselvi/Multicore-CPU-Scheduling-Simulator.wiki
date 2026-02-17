@@ -1,8 +1,6 @@
 ### Process Input Screen
 
 This screen shows the user entering process ID, arrival time, burst time, and priority values.
-<img width="191" height="247" alt="image" src="https://github.com/user-attachments/assets/bb4f06b8-d687-4d7d-bf77-931633b0764c" />
-
 
 ### Scheduling Result Output
 
